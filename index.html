@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Make trip — Travel Booking Portal</title>
+
+ 
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+<link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="" alt="">
+        <span>Make Trip</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="#book">Book</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary px-3" href="#book">Start Booking</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="row align-items-center text-center content">
+        <div>
+          <h1 class="display-5 fw-bold">Plan trips that feel effortless.</h1>
+          <p class="lead mb-4">Handpicked packages, flexible itineraries, and smooth booking — all in one place.</p>
+          <a href="#book" class="btn btn-light btn-lg me-2">Book Your Journey</a>
+          <a href="#packages" class="btn btn-outline-light btn-lg">Explore Packages</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <section id="packages" class="py-5 section-muted">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-semibold">Popular Tour Packages</h2>
+        
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card package-card shadow-soft border-0 h-100">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Beach escape">
+            <div class="card-body">
+              <h5 class="card-title">Beach Escape</h5>
+              <p class="card-text text-muted">3N/4D coastal retreat with water sports and sunset cruises.</p>
+              <span class="badge text-bg-primary">From 19999</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card package-card shadow-soft border-0 h-100">
+            <img src="https://images.unsplash.com/photo-1505764312813-632d43b88d54?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Mountain trek">
+            <div class="card-body">
+              <h5 class="card-title">Mountain Trek</h5>
+              <p class="card-text text-muted">4N/5D guided trek with campfire nights and local cuisine.</p>
+              <span class="badge text-bg-primary">From 39999</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card package-card shadow-soft border-0 h-100">
+            <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="City lights">
+            <div class="card-body">
+              <h5 class="card-title">City Lights</h5>
+              <p class="card-text text-muted">2N/3D urban getaway with museum passes and food trails.</p>
+              <span class="badge text-bg-primary">From 24999</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="book" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <h2 class="fw-semibold mb-3">Travel Booking Form</h2>
+          <p class="text-muted mb-4">Fill in your details. Fields marked with * are required.</p>
+
+          <form id="bookingForm" novalidate class="needs-validation">
+           
+            <div class="mb-3">
+              <label for="travellerName" class="form-label required">Traveller Name</label>
+              <input type="text" class="form-control" id="travellerName" placeholder="e.g., Aisha Verma" required />
+              <div class="form-text form-tip">Only letters and spaces, 2–50 chars.</div>
+              <div class="invalid-feedback">Please enter a valid name (letters & spaces, 2–50 chars).</div>
+            </div>
+
+           
+            <div class="mb-3">
+              <label for="dateOfTravel" class="form-label required">Date of Travel</label>
+              <input type="date" class="form-control" id="dateOfTravel" required />
+              <div class="invalid-feedback">Please select a future date.</div>
+            </div>
+
+          
+            <div class="mb-3">
+              <label for="pickup" class="form-label required">Pickup Location</label>
+              <input type="text" class="form-control" id="pickup" placeholder="e.g., Indira Nagar, Bengaluru" required />
+              <div class="form-text form-tip">2–100 chars. Letters, numbers, spaces, commas, dots, hyphens.</div>
+              <div class="invalid-feedback">Enter a valid pickup location.</div>
+            </div>
+
+          
+            <div class="mb-3">
+              <label for="destination" class="form-label required">Destination</label>
+              <input type="text" class="form-control" id="destination" placeholder="e.g., Coorg" required />
+              <div class="invalid-feedback">Enter a valid destination.</div>
+            </div>
+
+         
+            <div class="mb-3">
+              <label class="form-label required">Places to Visit</label>
+              <div id="placesContainer" class="vstack gap-2">
+                <div class="input-group">
+                  <input type="text" class="form-control place-input" placeholder="e.g., Abbey Falls" required />
+                  <button type="button" class="btn btn-outline-secondary remove-place d-none">Remove</button>
+                  <div class="invalid-feedback">Enter a valid place name.</div>
+                </div>
+              </div>
+              <div class="d-flex mt-2">
+                <button id="addPlaceBtn" type="button" class="btn btn-outline-primary add-btn">+ Add another place</button>
+              </div>
+              <div class="form-text form-tip">Add as many as you like.</div>
+            </div>
+
+        
+            <div class="mb-3">
+              <label for="persons" class="form-label required">Number of Persons</label>
+              <input type="number" class="form-control" id="persons" min="1" max="20" placeholder="e.g., 3" required />
+              <div class="invalid-feedback">Enter a number between 1 and 20.</div>
+            </div>
+
+            
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" value="" id="terms" required />
+              <label class="form-check-label required" for="terms">
+                I accept the Terms & Conditions
+              </label>
+              <div class="invalid-feedback">You must accept the terms to continue.</div>
+            </div>
+
+           
+            <div class="d-flex gap-2">
+              <button type="submit" class="btn btn-primary btn-lg">Submit Booking</button>
+              <button type="reset" class="btn btn-outline-secondary btn-lg">Reset</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="py-5 section-muted">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h3 class="fw-semibold">Have questions?</h3>
+          <p class="text-muted mb-0">Write to support@Maketrip.example and we’ll get back within 24 hours.</p>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <a href="#book" class="btn btn-primary btn-lg">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <p class="mb-0">© <span id="year"></span> Make Trip Travel Co.</p>
+      <div class="d-flex gap-3">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <script>
+    
+    const nameRegex = /^[A-Za-z ]{2,50}$/;                          
+    const locationRegex = /^[A-Za-z0-9 ,.\-]{2,100}$/;             
+    const personsRegex = /^\d+$/;                                    
+
+    const $ = (sel, root = document) => root.querySelector(sel);
+    const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+   
+    $('#year').textContent = new Date().getFullYear();
+
+   
+    const dateInput = $('#dateOfTravel');
+    const todayISO = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', todayISO);
+
+    
+    const placesContainer = $('#placesContainer');
+    const addPlaceBtn = $('#addPlaceBtn');
+
+    function makePlaceInput() {
+      const group = document.createElement('div');
+      group.className = 'input-group';
+      group.innerHTML = `
+        <input type="text" class="form-control place-input" placeholder="e.g., Raja's Seat" required />
+        <button type="button" class="btn btn-outline-secondary remove-place">Remove</button>
+        <div class="invalid-feedback">Enter a valid place name.</div>
+      `;
+      return group;
+    }
+
+    addPlaceBtn.addEventListener('click', () => {
+      const node = makePlaceInput();
+      placesContainer.appendChild(node);
+     
+      const allGroups = $$('.input-group', placesContainer);
+      if (allGroups.length > 1) {
+        allGroups.forEach(g => g.querySelector('.remove-place')?.classList.remove('d-none'));
+      }
+    });
+
+    placesContainer.addEventListener('click', (e) => {
+      if (e.target.classList.contains('remove-place')) {
+        const groups = $$('.input-group', placesContainer);
+        if (groups.length > 1) {
+          e.target.closest('.input-group').remove();
+      
+          const after = $$('.input-group', placesContainer);
+          if (after.length === 1) {
+            after[0].querySelector('.remove-place')?.classList.add('d-none');
+          }
+        }
+      }
+    });
+
+
+    function validateField(input, validatorFn) {
+      const ok = validatorFn(input.value.trim());
+      input.classList.toggle('is-invalid', !ok);
+      input.classList.toggle('is-valid', ok);
+      return ok;
+    }
+
+    function isFutureOrToday(dateStr) {
+      if (!dateStr) return false;
+      const chosen = new Date(dateStr);
+      const today = new Date();
+   
+      chosen.setHours(0,0,0,0);
+      today.setHours(0,0,0,0);
+      return chosen >= today;
+    }
+
+    $('#travellerName').addEventListener('input', (e) => validateField(e.target, v => nameRegex.test(v)));
+    $('#pickup').addEventListener('input', (e) => validateField(e.target, v => locationRegex.test(v)));
+    $('#destination').addEventListener('input', (e) => validateField(e.target, v => locationRegex.test(v)));
+    $('#persons').addEventListener('input', (e) => validateField(e.target, v => personsRegex.test(v) && +v >= 1 && +v <= 20));
+    $('#dateOfTravel').addEventListener('change', (e) => validateField(e.target, isFutureOrToday));
+
+    placesContainer.addEventListener('input', (e) => {
+      if (e.target.classList.contains('place-input')) {
+        validateField(e.target, v => locationRegex.test(v));
+      }
+    });
+
+  
+    $('#bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const travellerName = $('#travellerName');
+      const dateOfTravel = $('#dateOfTravel');
+      const pickup = $('#pickup');
+      const destination = $('#destination');
+      const persons = $('#persons');
+      const terms = $('#terms');
+
+      
+      const okName = validateField(travellerName, v => nameRegex.test(v));
+      const okDate = validateField(dateOfTravel, isFutureOrToday);
+      const okPickup = validateField(pickup, v => locationRegex.test(v));
+      const okDest = validateField(destination, v => locationRegex.test(v));
+      const okPersons = validateField(persons, v => personsRegex.test(v) && +v >= 1 && +v <= 20);
+      const okTerms = terms.checked;
+      terms.classList.toggle('is-invalid', !okTerms);
+
+     
+      const placeInputs = $$('.place-input', placesContainer);
+      const placesValid = placeInputs.map(inp => validateField(inp, v => locationRegex.test(v)));
+      const allPlacesOk = placesValid.every(Boolean);
+
+      if (!(okName && okDate && okPickup && okDest && okPersons && okTerms && allPlacesOk)) {
+        
+        const firstInvalid = $('.is-invalid');
+        if (firstInvalid) firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+     
+      const places = placeInputs.map(i => i.value.trim());
+      const [firstPlace, ...otherPlaces] = places;
+
+     
+      const payload = {
+        travellerName: travellerName.value.trim(),
+        dateOfTravel: dateOfTravel.value,
+        pickup: pickup.value.trim(),
+        destination: destination.value.trim(),
+        placesToVisit: [firstPlace, ...otherPlaces],
+        persons: Number(persons.value),
+        acceptedTerms: true,
+        submittedAt: new Date().toISOString()
+      };
+
+      
+      const dataParam = encodeURIComponent(JSON.stringify(payload));
+      window.location.href = `success.html?data=${dataParam}`;
+    });
+  </script>
+</body>
+</html>
